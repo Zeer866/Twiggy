@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Twig</string>
+    <string name="app_name">Twiggy</string>
     <string name="pane_left">Pane 1</string>
     <string name="pane_right">Pane 2</string>
     <string name="action_up">Up</string>
@@ -124,14 +124,14 @@
     <string name="action_pin_shortcut">Add shortcut to home screen</string>
     <string name="pin_shortcut_unsupported">Current launcher doesn\'t support pinning shortcuts</string>
     <string name="shortcut_open_mode_title">Shortcut opens with</string>
-    <string name="shortcut_source_unavailable">Couldn\'t reach this file\'s source; opening Twig instead</string>
+    <string name="shortcut_source_unavailable">Couldn\'t reach this file\'s source; opening Twiggy instead</string>
     <string name="confirm_remove_favorite">Remove %1$s from favorites?</string>
     <string name="action_rename">Rename</string>
     <string name="common_name">Name</string>
     <string name="dialog_ok">OK</string>
     <string name="dialog_cancel">Cancel</string>
     <string name="perm_needed_title">Storage access needed</string>
-    <string name="perm_needed_msg">Twig needs "All files access" to browse storage. Please enable it on the settings page that follows.</string>
+    <string name="perm_needed_msg">Twiggy needs "All files access" to browse storage. Please enable it on the settings page that follows.</string>
     <string name="perm_go_settings">Go to settings</string>
     <string name="empty_dir">(Empty folder)</string>
     <string name="msg_no_selection">Nothing selected</string>
