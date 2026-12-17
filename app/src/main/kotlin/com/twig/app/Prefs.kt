@@ -710,7 +710,7 @@ object Prefs {
     }
 
     /** Draw a subtle divider between list rows, default off. */
-    fun rowDivider(ctx: Context): Boolean = sp(ctx).getBoolean("row_divider", false)
+    fun rowDivider(ctx: Context): Boolean = sp(ctx).getBoolean("row_divider", true)
 
     fun setRowDivider(ctx: Context, on: Boolean) {
         sp(ctx).edit().putBoolean("row_divider", on).apply()
