@@ -347,6 +347,9 @@ class PaneFragment : Fragment() {
         }
         Prefs.defaultAppPreferences(requireContext()).registerOnSharedPreferenceChangeListener(defaultAppListener)
         b.list.layoutManager = glm
+        // The RecyclerView always fills its pane; row updates never resize the list itself.
+        // This lets RecyclerView skip re-measuring its parent for ordinary file-list changes.
+        b.list.setHasFixedSize(true)
         b.list.adapter = adapter
         treeIndentation = TreeIndentation(b.list, adapter) { Prefs.autoTreeIndent(requireContext()) }
         val itemDrag = ItemTouchHelper(object : ItemTouchHelper.SimpleCallback(ItemTouchHelper.UP or ItemTouchHelper.DOWN, 0) {

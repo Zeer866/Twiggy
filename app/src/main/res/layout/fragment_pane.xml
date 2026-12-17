@@ -11,7 +11,7 @@
     <LinearLayout
         android:id="@+id/path_bar"
         android:layout_width="match_parent"
-        android:layout_height="30dp"
+        android:layout_height="36dp"
         android:background="?attr/twigPathBarActive"
         android:gravity="center_vertical"
         android:orientation="horizontal"
@@ -20,8 +20,8 @@
 
         <ImageView
             android:id="@+id/iv_path_icon"
-            android:layout_width="14dp"
-            android:layout_height="14dp"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
             android:layout_marginEnd="6dp"
             android:tint="@color/white"
             android:contentDescription="@null" />
@@ -34,7 +34,7 @@
             android:singleLine="true"
             android:ellipsize="start"
             android:textColor="@color/white"
-            android:textSize="12sp" />
+            android:textSize="13sp" />
 
         <HorizontalScrollView
             android:id="@+id/path_scroll"
