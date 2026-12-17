@@ -3,7 +3,7 @@
     <color name="primary">#A85B00</color>        <!-- Deep orange for readable controls on light surfaces -->
     <color name="palette_primary_dark">#804400</color>
     <color name="accent">#FFB347</color>
-    <color name="palette_bg">#FAFAFA</color>
+    <color name="palette_bg">#FFF9F0</color>
     <color name="palette_surface">#FFFFFF</color>
     <color name="palette_dialog">#FFFFFF</color>
     <color name="text_primary">#212121</color>
@@ -13,11 +13,11 @@
          secondary grey reads as a smudge against the row background, and the size is the one thing this
          file manager is built around — it has to be legible at a glance. -->
     <color name="row_meta">#4E4E4E</color>
-    <color name="palette_divider">#E0E0E0</color>
+    <color name="palette_divider">#E9DDCB</color>
     <color name="selected">#FFF0D9</color>
     <color name="folder">#FBC02D</color>
     <color name="white">#FFFFFF</color>
-    <color name="palette_bar">#ECECEC</color>
+    <color name="palette_bar">#F5EBDD</color>
     <color name="palette_toolbar">#A85B00</color>
     <color name="action_text">#A85B00</color>   <!-- In-bar text buttons: switch to bright green under the dark theme to preserve contrast -->
     <!-- Pane path bar: active pane uses the bright color, inactive uses the dim one (in the dark theme the difference between the two is carried by this color pair,
