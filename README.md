@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/img/logo.png" width="120" alt="">
+  <img src="docs/img/logo.svg" width="120" alt="">
 </p>
 
-<h1 align="center">Twig</h1>
+<h1 align="center">Twiggy</h1>
 
 <p align="center"><strong>English</strong> · <a href="README.zh-CN.md">中文</a></p>
 
@@ -12,9 +12,9 @@ Native Kotlin and XML views, no Material library, minimal dependencies. When
 something can reasonably be written by hand, it is: WebDAV, S3 signing, git and
 restic are all implemented from scratch.
 
-**Twig will always be open source. No ads, no tracking, and no collection of any of your data.**
+**Twiggy will always be open source. No ads, no tracking, and no collection of any of your data.**
 
-If you enjoy Twig or find it useful, consider giving it a ⭐ or sharing it.
+If you enjoy Twiggy or find it useful, consider giving it a ⭐ or sharing it.
 
 **Version 1.19.0** (versionCode 333) · minSdk 24 / targetSdk 34 / compileSdk 36 ·
 [GPL-3.0](LICENSE)
@@ -67,7 +67,7 @@ If you enjoy Twig or find it useful, consider giving it a ⭐ or sharing it.
 
 **Sharing, terminal and git**
 
-| Another Twig found over UDP | A share mounted back as WebDAV | Git status beside a terminal | A command pinned to the home screen |
+| Another Twiggy found over UDP | A share mounted back as WebDAV | Git status beside a terminal | A command pinned to the home screen |
 |---|---|---|---|
 | ![](docs/img/screenshots/share-devices-found.webp) | ![](docs/img/screenshots/share-as-webdav.webp) | ![](docs/img/screenshots/terminal-git.webp) | ![](docs/img/screenshots/terminal-command-shortcut.webp) |
 
@@ -96,14 +96,14 @@ set *Filter APKs by Regular Expression* to pick one, or Obtainium will ask every
 cannot update in the background — `-full\.apk$` for the default build, `-libre\.apk$` for
 the free one.
 
-**[Get Twig on F-Droid](https://f-droid.org/packages/com.twig.app/)**: the `libre`
+**[Get Twiggy on F-Droid](https://f-droid.org/packages/com.twig.app/)**: the `libre`
 build uses unrar5j for read-only RAR. It shares the GitHub
 APKs’ signing key and is verified through reproducible builds. F-Droid automatically tracks stable
 release tags; updates appear after its build and repository publication steps.
 
 ---
 
-## Why Twig
+## Why Twiggy
 
 **One tree, every source.** Local storage, archives, FTP, SFTP, SMB, WebDAV,
 S3, NFS, restic repositories and Jellyfin/Emby libraries expand in place. Keep two
@@ -132,7 +132,7 @@ only after their APK cost is measured.
 - **Compare across sources.** Compare an SMB directory with local storage, or a
   document tree with an archive. Review differences, then run incremental or
   mirror sync with separate confirmation for newer destination files.
-- **Share beyond local storage.** Twig's HTTP/WebDAV server lets a desktop browse
+- **Share beyond local storage.** Twiggy's HTTP/WebDAV server lets a desktop browse
   and download files from connected sources and archives through one connection.
 - **Privileged access in the existing tree.** Root or Shizuku extends local access
   when ordinary permissions fall short; protected paths can participate in the
@@ -144,7 +144,7 @@ only after their APK cost is measured.
 - **Make websites your own.** Keep a self-hosted dashboard or web player alongside
   your files, pin it to the home screen, and tinker with its scripts, styles and
   visible elements using the built-in page tools. Downloads can go straight to
-  a destination picked in Twig. See [Websites and page customization](#websites-and-page-customization).
+  a destination picked in Twiggy. See [Websites and page customization](#websites-and-page-customization).
 
 ---
 
@@ -173,7 +173,7 @@ Where it goes (compressed entries inside the full `arm64-v8a` APK):
 | `libtwigzstd` / `libtermux` / `libtwigpty` | 111 KiB |
 
 Of the Bouncy Castle data, 1.16 MiB is three lookup tables for the `picnic`
-post-quantum signature scheme (`lowmcL{1,3,5}.bin.properties`). Twig pulls in the
+post-quantum signature scheme (`lowmcL{1,3,5}.bin.properties`). Twiggy pulls in the
 full Bouncy Castle only because Android's cut-down build lacks X25519, so this is
 1.16 MiB of pure dead weight — see the roadmap.
 
@@ -302,7 +302,7 @@ The compression dialog remembers the last ZIP, 7z or tar.gz format and Fast / St
   Delete and purge jobs have background progress and stop between backend calls when cancelled.
   Long-press Delete to recycle without confirmation only when every selected item can
   use the trash; permanent deletions still require confirmation.
-- **Share into Twig** to copy incoming files or save shared text as a UTF-8 file with an
+- **Share into Twiggy** to copy incoming files or save shared text as a UTF-8 file with an
   editable name. The destination picker has two panes, sorting, search and history, and
   follows the browser's fullscreen and toolbar-placement settings.
 - **Browser controls:** choose an OLED black theme, reorder root items and action buttons,
@@ -381,7 +381,7 @@ The compression dialog remembers the last ZIP, 7z or tar.gz format and Fast / St
 - **Split-APK bundles install directly**: `.xapk`, `.apks` and `.apkm` are read out of
   the archive and written to a `PackageInstaller` session, so a bundle from a mirror
   installs without a helper app.
-- **Twig works as a file picker**, both for other apps (`GET_CONTENT`) and for its
+- **Twiggy works as a file picker**, both for other apps (`GET_CONTENT`) and for its
   own imports — which is how you can pick a file from inside an SMB share or an
   archive, something the system picker cannot do.
 - **Home-screen shortcuts** for both directories (reveal in the tree) and individual
@@ -390,10 +390,10 @@ The compression dialog remembers the last ZIP, 7z or tar.gz format and Fast / St
   resolver on every tap) — and its icon reuses an already-cached thumbnail when one
   exists. Runs in its own task, so tapping one never routes through the main screen.
 
-Launchers such as Nova also list **Twig shortcut** and **Twig command shortcut** in
+Launchers such as Nova also list **Twiggy shortcut** and **Twiggy command shortcut** in
 their shortcut/action picker. Select a directory, file or website and confirm, or
 select a command location and configure its command with the same dialog used in
-Twig. SFTP locations use SSH. Local directories (including `/`) use the app uid
+Twiggy. SFTP locations use SSH. Local directories (including `/`) use the app uid
 unless **Use privileged session** is checked. This defaults off and follows the
 privilege provider selected in Settings: Root (su) or Shizuku. Saved shortcuts keep
 the chosen provider and Shizuku uid; an unavailable or changed identity fails
@@ -405,14 +405,14 @@ be selected because they cannot be reopened after a process restart.
 
 - **Web search and websites:** configure a search homepage and query template, choose a system search handler, and optionally share a bookmark's page settings across its exact hostname. Website links offer copy, share and opening in the default browser.
 
-Keep a self-hosted dashboard, web music player or favourite site in Twig's **Websites**
+Keep a self-hosted dashboard, web music player or favourite site in Twiggy's **Websites**
 root, and tinker with the page to make it feel a little more like your own app.
 Each bookmark opens in its own
 task through Android's system WebView; pin it to the home screen for direct access.
 Opening an already-running website returns to its existing page rather than loading
 the URL again.
 
-Twig can also open HTTP(S) links from other apps in temporary website tasks. They use
+Twiggy can also open HTTP(S) links from other apps in temporary website tasks. They use
 website defaults and enter the bookmark list only through **Add website**. Long-press
 the **Websites** root to edit defaults: display choices initialise new bookmarks;
 shared JavaScript, CSS, hidden-element and blocking rules apply to existing pages too.
@@ -431,7 +431,7 @@ Long-press its tree entry to edit it or add a home-screen shortcut. Site setting
   JavaScript runs after page load; scripts, styles and hidden elements apply to the
   saved site's same-origin main page.
 - **Requests and login:** custom User-Agent, manual request headers and HTTP Basic
-  authentication. Saved Basic credentials and header values use Twig's encrypted
+  authentication. Saved Basic credentials and header values use Twiggy's encrypted
   secret storage. Headers apply to same-origin GET page navigation, not every API or
   resource request.
 - **Resource blocking:** one domain or URL pattern per line, with `*` wildcards, to
@@ -444,9 +444,9 @@ Long-press its tree entry to edit it or add a home-screen shortcut. Site setting
   enable **Computer debugging (session)** and use `chrome://inspect/#devices` with
   USB debugging; some Android development builds force WebView debugging on.
 - **Downloads:** HTTP(S) downloads go to `Downloads/twig` by default. Confirm the file
-  name or choose another writable destination through Twig's own picker, including
+  name or choose another writable destination through Twiggy's own picker, including
   connected storage, with transfer progress and cancellation.
-- **File uploads:** choose one or multiple files through Twig's own picker, including
+- **File uploads:** choose one or multiple files through Twiggy's own picker, including
   files on connected storage, according to the page's upload request.
 - **Camera, microphone and location:** each bookmark has separate ask/allow/deny
   controls for its saved HTTPS origin. Capture and location also require Android
@@ -460,12 +460,12 @@ Long-press its tree entry to edit it or add a home-screen shortcut. Site setting
   it cannot guarantee uninterrupted execution under Android power management or a
   site's own pause logic.
 
-Cookies and login state persist in Twig's shared WebView profile, separate from your
+Cookies and login state persist in Twiggy's shared WebView profile, separate from your
 other browsers; bookmarks are not isolated account containers. Website compatibility
 depends on the installed system WebView.
 
-When Twig's master password is enabled, opening a website or returning to its task
-requires unlocking Twig if it is locked. Cookies and the live page are retained,
+When Twiggy's master password is enabled, opening a website or returning to its task
+requires unlocking Twiggy if it is locked. Cookies and the live page are retained,
 and opted-in background sessions continue. While locked, website windows block screenshots
 and recent-task previews; after unlocking, the site's **Prevent screenshots** setting applies.
 
@@ -503,11 +503,11 @@ all work the same way.
 - **Text encoding is a preference, not a guess**: one decoder (`TextCodec`) tries BOM,
   then strict UTF-8, then the fallbacks you ordered (GB18030 by default). Editing is not
   limited to UTF-8 — a file is written back in the encoding it was read with, and if the
-  original encoding cannot represent something you typed, Twig asks instead of silently
+  original encoding cannot represent something you typed, Twiggy asks instead of silently
   substituting `?`. The viewer’s encoding menu can reopen a file with a chosen encoding
   and remember that choice; Auto restores normal detection.
 - Writable local and SAF documents and text files open in external editors with save-back
-  access. Apps without an edit handler use viewing; Twig’s own network and archive sources
+  access. Apps without an edit handler use viewing; Twiggy’s own network and archive sources
   continue to provide read-only handles.
 - Hex viewer with virtual scrolling, a draggable scrollbar and text/HEX search
 - **PDF reader** on the platform renderer: continuous or single-page scrolling,
@@ -639,9 +639,9 @@ here, and `org.json` ships with Android.
 A minimal HTTP/1.1 server written directly on `ServerSocket` — no new dependency.
 Point a browser at the device for a file listing with range downloads and
 drag-and-drop upload; the same port also speaks **WebDAV**, so Finder, Windows
-Explorer or another copy of Twig can mount it. **Read-only by default**, optional
+Explorer or another copy of Twiggy can mount it. **Read-only by default**, optional
 Basic auth, foreground service with a Wi-Fi lock, and UDP discovery so another
-Twig can find it and save it as a connection.
+Twiggy can find it and save it as a connection.
 
 ### Security
 
@@ -651,7 +651,7 @@ Twig can find it and save it as a connection.
   master password on or off only rewraps that one key — not a byte of field ciphertext is
   rewritten. No new dependency: scrypt comes from the Bouncy Castle already in the APK.
 - The master password is an **app lock checked at every entry point** — the main UI,
-  "open with Twig", "copy to…", the file picker, the terminal shortcut and the remote
+  "open with Twiggy", "copy to…", the file picker, the terminal shortcut and the remote
   command shortcuts, launcher-configured actions, and website tasks. **Lock** drops the
   key from memory while music, terminals and sharing keep running. Directly pinned file
   shortcuts are an exception: local and SAF files need no decrypted secret
@@ -661,7 +661,7 @@ Twig can find it and save it as a connection.
   zero APK cost) exists alongside the master password, which stays the root key.
 - **Config backup** (`.twigbak`): connections, settings and website bookmarks (including
   scripts, styles and rules) as JSON, optionally encrypted
-  with a separate export password, and written through Twig's own directory picker — so a
+  with a separate export password, and written through Twiggy's own directory picker — so a
   backup can go straight to SMB, WebDAV or S3. Import merges rather than replaces, and
   tokens, host keys and the data key are never exported. Website bookmark lists are
   restored as a whole; their Basic credentials and headers are re-encrypted for the
@@ -760,7 +760,7 @@ Browsing, copying, moving, deleting, thumbnails and search then work unchanged.
 
 ## License
 
-Twig is **GPL-3.0-only** — see [LICENSE](LICENSE).
+Twiggy is **GPL-3.0-only** — see [LICENSE](LICENSE).
 
 That is inherited rather than chosen: the Termux terminal emulator and the
 Jellyfin FFmpeg decoder are both GPLv3, and linking them makes the application
@@ -772,12 +772,12 @@ GPLv3.
 - [THIRD_PARTY.md](THIRD_PARTY.md) — every third-party component, its version and
   its license
 
-**Trademarks.** The "Twig" name and the application icon are not covered by the
+**Trademarks.** The "Twiggy" name and the application icon are not covered by the
 GPL grant. Fork and modify the code freely; please rename and re-icon anything
 you redistribute, so users are not misled about where it came from.
 
 **RAR notice.** As required by the UnRAR license: the RAR-handling code in this
-program may not be used to develop a RAR (WinRAR) compatible archiver. Twig only
+program may not be used to develop a RAR (WinRAR) compatible archiver. Twiggy only
 extracts RAR archives; it does not implement RAR compression.
 
 ---
@@ -807,7 +807,7 @@ changing subsystems like the terminal, thumbnails or the TS demuxer.
 
 ## Support
 
-If you would like to support Twig further, you can buy me a coffee—or a few more AI tokens ☕. Thank you for helping me keep developing and maintaining Twig.
+If you would like to support Twiggy further, you can buy me a coffee—or a few more AI tokens ☕. Thank you for helping me keep developing and maintaining Twiggy.
 
 Cryptocurrency donations are welcome at the addresses below:
 
@@ -860,7 +860,7 @@ Supported EVM networks: Ethereum, Base, Arbitrum and BNB Chain.
 - **0.74** — Group sorting extended to the tree list; fixes for a remembered
   expansion state and a full-list flicker on selection.
 - **0.77** — Terminal appearance: font import (the criterion is a 0.5em advance),
-  colour schemes, and a pinch-zoom fix. Twig became usable as a file picker.
+  colour schemes, and a pinch-zoom fix. Twiggy became usable as a file picker.
 - **0.78** — SFTP command shortcuts, runnable in a terminal or silently, pinnable
   to the home screen.
 - **0.79** — **Local shell terminal** on Termux's native PTY — no bridge threads,
@@ -898,7 +898,7 @@ Supported EVM networks: Ethereum, Base, Arbitrum and BNB Chain.
   takes the colour of whatever page sits above it, instead of being a black strip.
 - **1.3** — **Security**: saved credentials encrypted behind a two-layer Keystore key,
   the master password promoted to an app-wide lock guarding all six entry points,
-  fingerprint unlock, and `.twigbak` config backup written through Twig's own picker
+  fingerprint unlock, and `.twigbak` config backup written through Twiggy's own picker
   (so it can land on SMB or WebDAV). **SD cards and USB drives** as root entries. Row
   height and text size split into independent preferences and the one-off settings pulled
   out of the menu into the settings page; adaptive and themed launcher icon; a Terminal
